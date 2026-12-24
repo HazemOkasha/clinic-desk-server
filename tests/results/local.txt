@@ -1,0 +1,36 @@
+ok   account waits after 5 wrong passwords 
+ok   old password hash upgraded at sign-in 
+ok   forgot password shows no code 
+ok   wrong recovery code refused 
+ok   recovery code sets a new password once 
+-- two windows at the same moment
+ok   same patient: both changes kept 
+ok   stock: both changes counted 
+ok   two invoices at once: different numbers, balance adds up 
+ok   each payment keeps its invoice number 
+ok   double booking: second one refused with a message 
+ok   same detail twice: other value listed in Settings 
+ok   both windows end with the same data 
+-- failures
+ok   window closed right after a change: change is there 
+ok   a page that breaks shows a message, the rest works 
+ok   unexpected error: message, no crash 
+ok   storage full: clear warning, nothing pretended 
+ok   space again: saved 
+-- files
+ok   only real pictures and PDFs accepted 
+ok   DICOM accepted under CBCT 
+ok   delete asks first, then removes the file 
+-- patients
+ok   birth date in the future refused 
+ok   patient without records can be deleted 
+ok   patient with invoices is archived instead 
+ok   archived: out of lists and search, record kept 
+-- backup and restore
+ok   restore brings everything back 
+ok   tampered backup refused, nothing changed 
+ok   half-downloaded backup refused 
+-- idle
+ok   signed out after an hour without use 
+[]
+28 of 28 passed

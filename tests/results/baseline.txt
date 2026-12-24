@@ -1,0 +1,8 @@
+{"N": 100, "MB": 0.2, "save": 7, "kept": 100, "dash": 24, "pat": 9, "app": 10, "cal": 7, "msg": 14, "lab": 3, "fin": 5, "inv": 9, "rx": 6, "doc": 3} []
+{"N": 500, "MB": 1, "save": 19, "kept": 500, "dash": 51, "pat": 19, "app": 13, "cal": 7, "msg": 42, "lab": 4, "fin": 6, "inv": 10, "rx": 17, "doc": 4} []
+{"N": 1000, "MB": 1.9, "save": 27, "kept": 1000, "dash": 103, "pat": 48, "app": 21, "cal": 8, "msg": 90, "lab": 6, "fin": 9, "inv": 13, "rx": 34, "doc": 5} []
+{"N": 2000, "MB": 3.6, "save": 55, "kept": 2000, "dash": 181, "pat": 79, "app": 49, "cal": 37, "msg": 207, "lab": 7, "fin": 8, "inv": 12, "rx": 63, "doc": 7} []
+{"N": 4000, "MB": 7.2, "save": 25, "kept": 1436, "dash": 383, "pat": 244, "app": 68, "cal": 14, "msg": 299, "lab": 9, "fin": 8, "inv": 11, "rx": 118, "doc": 9} []
+{"N": 6000, "MB": 10.9, "save": 51, "kept": 1436, "dash": 599, "pat": 301, "app": 101, "cal": 13, "msg": 412, "lab": 12, "fin": 10, "inv": 12, "rx": 197, "doc": 13} []
+{"N": 8000, "MB": 14.4, "save": 65, "kept": 1436, "dash": 1089, "pat": 333, "app": 232, "cal": 17, "msg": 824, "lab": 14, "fin": 10, "inv": 12, "rx": 178, "doc": 12} []
+{"N": 10000, "MB": 18, "save": 70, "kept": 1436, "dash": 1200, "pat": 552, "app": 227, "cal": 21, "msg": 760, "lab": 16, "fin": 12, "inv": 14, "rx": 265, "doc": 14} []

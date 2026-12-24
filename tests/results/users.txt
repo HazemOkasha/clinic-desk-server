@@ -1,0 +1,70 @@
+
+== 5 users, 8000 patients: 410 actions in 41 s | all signed in and loaded in 1746 ms | average 9 ms, P95 18 ms, P99 23 ms | errors 0 | server CPU 4% of one core, memory 331 MB
+   login                      5 avg 132 p95 150 p99 150  
+   first load                 5 avg 1132 p95 1487 p99 1487  
+   warmup                     1 avg 9 p95 9 p99 9  
+   edit patient              28 avg 14 p95 17 p99 17  
+   patient search            50 avg 10 p95 13 p99 19  
+   live update              256 avg 7 p95 15 p99 23  
+   create invoice            22 avg 18 p95 23 p99 23  
+   open again                19 avg 6 p95 12 p99 12  
+   book                      27 avg 12 p95 17 p99 17  
+   upload file                5 avg 15 p95 17 p99 17  
+   same save sent twice       3 avg 7 p95 9 p99 9  
+   checks: stock ok | invoices ok (22) | payments ok | repeated numbers 0 | double bookings 0 (27 booked, 0 refused) | wrong balances 0 | 3 saves sent twice
+
+== 10 users, 8000 patients: 796 actions in 41 s | all signed in and loaded in 3238 ms | average 8 ms, P95 18 ms, P99 27 ms | errors 0 | server CPU 6% of one core, memory 585 MB
+   login                     10 avg 413 p95 451 p99 451  
+   first load                10 avg 1332 p95 2595 p99 2595  
+   warmup                     1 avg 11 p95 11 p99 11  
+   patient search            85 avg 10 p95 14 p99 28  
+   open again                57 avg 6 p95 9 p99 10  
+   edit patient              22 avg 14 p95 18 p99 22  
+   book                      36 avg 11 p95 15 p99 17  refused 3
+   live update              546 avg 7 p95 15 p99 26  
+   create invoice            40 avg 18 p95 27 p99 27  
+   upload file                5 avg 19 p95 47 p99 47  
+   same save sent twice       5 avg 5 p95 6 p99 6  
+   checks: stock ok | invoices ok (40) | payments ok | repeated numbers 0 | double bookings 0 (33 booked, 3 refused) | wrong balances 0 | 5 saves sent twice
+
+== 25 users, 8000 patients: 3028 actions in 42 s | all signed in and loaded in 3446 ms | average 15 ms, P95 23 ms, P99 274 ms | errors 0 | server CPU 16% of one core, memory 410 MB
+   login                     25 avg 540 p95 561 p99 561  
+   first load                25 avg 1461 p95 2864 p99 2875  
+   warmup                     1 avg 11 p95 11 p99 11  
+   upload file               19 avg 15 p95 37 p99 37  
+   open again               148 avg 32 p95 23 p99 974  
+   patient search           182 avg 12 p95 17 p99 200  
+   create invoice           116 avg 26 p95 55 p99 109  
+   edit patient              84 avg 37 p95 38 p99 689  
+   book                      95 avg 23 p95 32 p99 818  refused 14
+   live update             2371 avg 12 p95 19 p99 266  
+   same save sent twice      13 avg 42 p95 436 p99 436  refused 1
+   checks: stock ok | invoices ok (116) | payments ok | repeated numbers 0 | double bookings 0 (81 booked, 14 refused) | wrong balances 0 | 13 saves sent twice
+
+== 50 users, 8000 patients: 5980 actions in 42 s | all signed in and loaded in 2203 ms | average 44 ms, P95 272 ms, P99 772 ms | errors 0 | server CPU 34% of one core, memory 561 MB
+   login                     50 avg 1036 p95 1819 p99 1832  
+   first load                50 avg 231 p95 1212 p99 1243  
+   warmup                     1 avg 4 p95 4 p99 4  
+   edit patient             136 avg 72 p95 595 p99 1030  
+   patient search           349 avg 48 p95 284 p99 526  
+   create invoice           178 avg 81 p95 477 p99 1016  
+   book                     181 avg 77 p95 495 p99 976  refused 50
+   live update             4781 avg 39 p95 253 p99 719  
+   open again               294 avg 72 p95 433 p99 1240  
+   same save sent twice      25 avg 11 p95 32 p99 55  refused 2
+   upload file               45 avg 76 p95 447 p99 868  
+   checks: stock ok | invoices ok (178) | payments ok | repeated numbers 0 | double bookings 0 (131 booked, 50 refused) | wrong balances 0 | 25 saves sent twice
+
+== 100 users, 8000 patients: 12487 actions in 42 s | all signed in and loaded in 3064 ms | average 120 ms, P95 513 ms, P99 850 ms | errors 0 | server CPU 48% of one core, memory 661 MB
+   login                    100 avg 1834 p95 2957 p99 2992  
+   first load               100 avg 402 p95 1215 p99 2177  
+   warmup                     1 avg 5 p95 5 p99 5  
+   open again               583 avg 143 p95 622 p99 1296  
+   upload file               66 avg 156 p95 604 p99 763  
+   book                     343 avg 245 p95 1132 p99 1427  refused 166
+   patient search           631 avg 114 p95 480 p99 667  
+   create invoice           325 avg 238 p95 983 p99 1224  
+   edit patient             242 avg 223 p95 907 p99 1429  
+   live update            10283 avg 108 p95 471 p99 677  
+   same save sent twice      52 avg 137 p95 628 p99 940  refused 12
+   checks: stock ok | invoices ok (325) | payments ok | repeated numbers 0 | double bookings 0 (177 booked, 166 refused) | wrong balances 0 | 52 saves sent twice

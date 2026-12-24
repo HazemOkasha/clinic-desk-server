@@ -1,0 +1,12 @@
+/* synthetic clinic data at any size: made-up names, phone numbers with 0190-0193 prefixes that are not real mobile codes */
+function synth(DB,N,o){o=o||{};let z=o.seed||12345;const rn=()=>{z=(z+0x6D2B79F5)|0;let t=Math.imul(z^z>>>15,1|z);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296},pk=a=>a[Math.floor(rn()*a.length)];
+const F="Sara Mona Aya Nour Salma Heba Dina Rana Laila Mariam Ahmed Omar Karim Tarek Amr Hossam Wael Ramy Hany Ali".split(" "),L="Hassan Mansour Farouk Adel Samir Gamal Helmy Saad Zaki Fathy Nabil Tawfik Salem Kamel Fouad Rizk".split(" "),K="Aziz Barakat Diab Fahmy Farag Gaber Hafez Hamed Hosny Labib Maher Nasr Radwan Salah Shehata Zidan".split(" ");
+const T=o.td,add=(d,n)=>{const x=new Date(d+"T12:00:00Z");x.setUTCDate(x.getUTCDate()+n);return x.toISOString().slice(0,10)},D=DB.docs.map(d=>d.n),P=Object.keys(DB.set.prices);let inv=500000;
+DB.pats=[];DB.appts=[];DB.pays=[];DB.lab=[];DB.rx=[];
+for(let i=1;i<=N;i++){const id="t"+i,p={id,name:pk(F)+" "+pk(L)+" "+pk(K)+" "+i,phone:"019"+(i%4)+" "+String(1000000+i),bal:0,dob:add(T,-(3000+Math.floor(rn()*22000))),addr:"Cairo",alerts:rn()<.12?"Penicillin allergy":"",notes:"",ss:[],adj:[],fam:[],wallet:0,wt:[],files:[],photo:"",smp:1};
+const n=1+Math.floor(rn()*3);for(let k=0;k<n;k++){const d=add(T,-1-Math.floor(rn()*700)),h=9+Math.floor(rn()*8),time=String(h).padStart(2,"0")+":"+pk(["00","30"]),pr=pk(P),cost=DB.set.prices[pr]||500,paid=rn()<.9?cost:Math.round(cost/2),doc=D[i%D.length],aid="tA"+i+"_"+k,no="INV-"+(++inv),at=d+"T"+time+":00.000Z";
+DB.appts.push({id:aid,date:d,time,pid:id,doc,reason:pr,st:"Completed",due:cost-paid,nc:0,len:30,sess:no,done:at});p.ss.push({id:"tS"+i+"_"+k,no,d,doc,items:[{proc:pr,price:cost,tooth:"16"}],gross:cost,disc:0,dt:"",dv:0,cost,paid,m:"Cash",note:"",aid,by:"Test",at});p.bal+=cost-paid;DB.pays.push({_k:"tP"+i+"_"+k,d,pid:id,amt:paid,m:"Cash",svc:pr,doc,inv:no,by:"Test",at});
+if(/Crown|Veneer/.test(pr))DB.lab.push({id:"tL"+i+"_"+k,pid:id,proc:"Single crown Zircon",units:1,tooth:"16",shade:"A2",doc,sent:d,exp:add(d,7),cost:1200,price:2400,got:1,gotOn:add(d,7),paid:1,type:"Final",aid,sproc:pr,inv:no,by:"Test",at});
+if(rn()<.2)DB.rx.push({id:"tR"+i+"_"+k,d,pid:id,doc,items:[{n:"Paracetamol 500 mg",dose:"1 tablet",freq:"when needed",dur:"3 days",ins:""}],meds:"Paracetamol 500 mg",note:"",aid,by:"Test",at})}DB.pats.push(p)}
+DB.invN=Math.max(DB.invN,1004);return DB}
+if(typeof module!="undefined")module.exports=synth;

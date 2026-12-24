@@ -1,0 +1,5 @@
+
+8000 patients | sign in and open 1.3 s | reload 1.0 s | 8009 17633 16927 16939 403 4643 3254
+  middle/worst ms: dash 93/156, cal 36/58, app 38/87, pat 13/14, doc 19/24, rx 10/12, msg 71/87, lab 10/13, fin 37/38, inv 24/40, staff 10/15, usr 20/23, set 11/30, eod 25/26, finance month 78/93, finance exp 20/64, finance inv 65/84, finance labp 28/40, finance sal 20/22, invoices, 100 more 73/116, doctor month 73/101, doctor work page 44/49, patient search 11/13, patient picker 8/11, profile 13/20, show 100 more 27/35, appointment filter 32/69, save one change 140/154, excel export 605/627, err=0
+  longest freeze 631 ms
+  memory 44 MB, after 280 page switches 44 MB []

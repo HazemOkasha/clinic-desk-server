@@ -1,0 +1,20 @@
+   patients in the page: 8000
+ok   sent again by itself, and only one invoice exists 
+ok   page refreshed during a save: exactly one invoice 
+ok   refreshed before the server got it: still saved, once 
+ok   server killed: clear notice, page keeps working 
+ok   server back: saved by itself, signed in still, one invoice 
+ok   database crashed: server stays up and answers 503 
+ok   database back: saved by itself, one invoice 
+ok   live updates work again after the crash 
+ok   same detail changed twice: one value wins everywhere and the other is listed 
+   slow 3G-like connection (1.5 Mbit/s): open with 8,000 patients in 14.2 s
+ok   no page errors in all of this 
+-- server killed in the middle of heavy saving
+ok   no half-saved invoice: every simulated invoice has its payment 
+ok   and every balance still equals its invoices 
+-- backup and restore
+ok   backup made 
+ok   restored into a separate test database, identical record for record (1 s) 
+ok   file archive identical 
+15 of 15 passed

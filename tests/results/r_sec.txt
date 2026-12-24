@@ -1,0 +1,135 @@
+ok   before sign-in the page holds no clinic data 
+ok   wrong password refused 
+ok   administrator signs in 
+ok   no password hash in the page 
+ok   weak password refused 
+ok   password changed 
+ok   doctors saved 
+ok   same doctor twice refused 
+ok   5 staff accounts saved 
+ok   patient added on device 2 shows on device 1 
+ok   doctor does not see a patient who is not his 
+ok   duplicate patient refused 
+ok   booking reaches the doctor with the patient 
+ok   front desk sees the checkout live 
+ok   paid invoice on all devices 
+ok   lab cost filled by the server for staff who cannot see it 
+ok   receptionist gets no accounts list 
+ok   file uploaded 
+ok   program named .pdf refused 
+ok   file opens the same on another device 
+ok   offline: clear notice 
+ok   offline: not on the other device yet 
+ok   back online: saved by itself 
+ok   reload keeps the session 
+ok   Arabic, right to left 
+ok   after sign-out no patient data is left in the page 
+ok   and the session is gone 
+ok   disabled account is thrown out at once 
+[]
+28 of 28
+-- without signing in
+ok   refused: state 
+ok   refused: people 
+ok   refused: changes?since=0 
+ok   refused: patients?q=a 
+ok   refused: events 
+ok   refused: files/19x1pcd45x28fa2s41ad9d 
+ok   save refused 
+ok   no source or system file: /server/app.js 
+ok   no source or system file: /../app.js 
+ok   no source or system file: /..%2fapp.js 
+ok   no source or system file: /%2e%2e/schema.sql 
+ok   no source or system file: /template.json 
+ok   no source or system file: /.env 
+ok   no source or system file: /api/../../etc/passwd 
+-- one clinic can never reach another
+ok   clinic B sees none of clinic A's records 
+ok   clinic B can't open clinic A's file 
+ok   clinic B writing to clinic A's patient id changes nothing there 
+ok   booking for an unknown patient refused 
+ok   database itself blocks other clinics (row-level security) 
+ok   the app cannot erase the audit log 
+-- roles
+ok   receptionist can't change own adm 
+ok   receptionist can't change own role 
+ok   receptionist can't change own perms 
+ok   receptionist can't change own dis/must/doc 
+ok   doctor can't change own adm 
+ok   doctor can't change own role 
+ok   doctor can't change own perms 
+ok   doctor can't change own dis/must/doc 
+ok   owner can't change own adm 
+ok   owner can't change own role 
+ok   owner can't change own perms 
+ok   owner can't change own dis/must/doc 
+ok   owner can't raise someone to owner 
+ok   owner can't change the administrator's account or password 
+ok   receptionist can't create accounts 
+ok   nobody can create a second administrator 
+ok   doctor receives no expenses, staff pay or other doctors' payments 
+ok   the other doctor doesn't get this patient 
+ok   doctor gets no balance or wallet figures 
+ok   doctors' shares are hidden from staff 
+ok   receptionist can't change prices 
+ok   receptionist can't change an invoice total 
+ok   receptionist can't remove an invoice 
+ok   receptionist: a forged 'before' copy changes nothing 
+ok   doctor can't change an invoice total 
+ok   doctor can't remove an invoice 
+ok   doctor: a forged 'before' copy changes nothing 
+ok   patient with invoices can't be deleted, even by the administrator 
+ok   a payment can't be deleted 
+ok   a doctor can't change another doctor's visit 
+ok   a doctor can't skip the checkout 
+-- requests from other websites, tokens, sessions
+ok   save without the CSRF token refused 
+ok   save from another website refused 
+ok   cookie is HttpOnly and SameSite=Strict 
+ok   old cookie is useless after sign-out 
+ok   password change gives a new session id 
+ok   and ends the other sessions 
+ok   made-up session ids refused 
+ok   tokens are stored only as hashes 
+ok   passwords are Argon2id with separate salts 
+ok   unknown and real usernames take about the same time (31 / 35 ms) 
+ok   same message for both 
+ok   account locks after 5 wrong passwords 
+ok   guessed recovery code refused 
+ok   real recovery code works once 
+-- hostile input
+ok   search is not SQL: "' OR 1=1 --" 
+ok   search is not SQL: "'; DROP TABLE patients; --" 
+ok   search is not SQL: '%' 
+ok   search is not SQL: '\\' 
+ok   search is not SQL: '{"$gt":""}' 
+ok   search is not SQL: '\x00' 
+ok   odd ids refused 
+ok   script hidden in a photo refused 
+ok   SVG photo refused 
+ok   script hidden in the logo refused 
+ok   bad amount refused: nan 
+ok   bad amount refused: huge 
+ok   bad amount refused: neg 
+ok   bad amount refused: over 
+ok   prototype pollution has no effect 
+ok   oversized sign-in refused 
+ok   broken request handled, no internals shown 
+ok   program upload refused 
+ok   web page upload refused 
+ok   file name cannot choose where it is stored 
+ok   downloads are attachments, not cached, sandboxed 
+ok   file comes back byte for byte 
+ok   role without patient access can't upload 
+-- headers and errors
+ok   header content-security-policy 
+ok   header x-frame-options 
+ok   header x-content-type-options 
+ok   header referrer-policy 
+ok   header cache-control 
+ok   scripts only with a one-time key 
+ok   server software not announced 
+ok   no CORS access for other sites 
+ok   log holds no passwords, tokens or patient names 
+ok   audit log has no passwords 
+98 of 98 passed

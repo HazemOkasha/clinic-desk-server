@@ -1,0 +1,4 @@
+note apMenu({dataset:{i:DB.appts[0].id},getBoundingClientRect:()=>({}),closest:()=>null}) Cannot read properties of undefined (reading 'includes')
+note apMenu({dataset:{i:DB.appts[0].id},getBoundingClientRect:()=>({}),closest:()=>null}) Cannot read properties of undefined (reading 'includes')
+fields filled 2237 | places where a script ran or was placed: []
+[]

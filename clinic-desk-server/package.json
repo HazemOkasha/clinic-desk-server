@@ -1,0 +1,1 @@
+{"name":"clinic-desk-server","version":"1.0.0","private":true,"type":"commonjs","engines":{"node":">=20"},"scripts":{"start":"node app.js","migrate":"node cli.js migrate"},"dependencies":{"argon2":"0.45.3","pg":"8.23.1"}}

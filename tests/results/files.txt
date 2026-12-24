@@ -1,0 +1,17 @@
+4,000 patients got a file: 4000 files, 3.25 GB in 51 s, 10 at a time | upload average 32 ms, P95 66 ms, P99 97 ms | errors 0
+all 4000 downloaded again: 0 damaged | average 50 ms, P95 92 ms, P99 117 ms | server memory at most 368 MB
+ok   every file intact 
+ok   4,000 patients with files in the database 
+ok   DICOM of 100, 200 and 290 MB at the same time (849 ms, 1462 ms, 1792 ms; server memory 368 → 369 MB) 
+ok   100 MB study comes back unchanged 
+ok   200 MB study comes back unchanged 
+ok   290 MB study comes back unchanged 
+ok   file over 300 MB refused 
+ok   also when the sender hides the size 
+ok   upload cut off half way leaves nothing behind 
+ok   and works when repeated 
+ok   interrupted download continues where it stopped 
+ok   same upload sent twice is stored once 
+ok   but its content can't be swapped 
+ok   doctor tried 20 files of other doctors' patients by changing the address: none opened 
+all file checks passed

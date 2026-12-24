@@ -1,0 +1,5 @@
+294 screens checked | layout problems: [(360, 'errors', ['Transition was skipped. New ViewTransition started', 'Transition was skipped. New ViewTransition started']), (390, 'errors', ['Transition was skipped. New ViewTransition started', 'Transition was skipped. New ViewTransition started']), (768, 'errors', ['Transition was skipped. New ViewTransition started', 'Transition was skipped. New ViewTransition started']), (1024, 'errors', ['Transition was skipped. New ViewTransition started', 'Transition was skipped. New ViewTransition started']), (1440, 'errors', ['Transition was skipped. New ViewTransition started', 'Transition was skipped. New ViewTransition started'])]
+
+# small touch target 6
+    cb c-t,lk -> ['360 dash', '390 dash', '768 dash'] 3
+    lk -> ['360 prof', '390 prof', '768 prof'] 3
